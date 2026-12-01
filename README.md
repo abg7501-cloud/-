@@ -1,0 +1,1 @@
+Copy the organization callable functions from the previous GeoShare backend packages into this Firebase Functions project and export them from `index.ts`. This Android starter currently calls `createOrganization` only. It does not yet load member/invitation lists or call invite/accept/change-role/remove functions. Deploy only after Emulator Suite tests and review.
