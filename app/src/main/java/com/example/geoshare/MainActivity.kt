@@ -60,7 +60,7 @@ private fun HomeScreen(
             onClick = onMap,
             modifier = Modifier.fillMaxWidth()
         ) {
-            Text("نقشه ماهواره‌ای")
+            Text("نقشه ماهواره‌ای (موقتاً غیرفعال)")
         }
         Button(
             onClick = onOrganization,
@@ -106,16 +106,18 @@ private fun SatelliteMapScreen(onBack: () -> Unit) {
             }
         }
 
-        GoogleMap(
-            modifier = Modifier.weight(1f).fillMaxWidth(),
-            properties = MapProperties(mapType = MapType.SATELLITE),
-            uiSettings = MapUiSettings(zoomControlsEnabled = true)
-        )
-
+        Spacer(Modifier.height(24.dp))
         Text(
-            "در این نسخه هنوز موقعیت اعضا دریافت یا نمایش داده نمی‌شود.",
-            Modifier.padding(12.dp),
-            style = MaterialTheme.typography.bodySmall
+            "نقشه در این نسخه موقتاً غیرفعال است.",
+            Modifier.padding(horizontal = 20.dp),
+            style = MaterialTheme.typography.headlineSmall
+        )
+        Text(
+            "برای فعال‌سازی دوبارهٔ نقشه، ابتدا سرویس نقشه و تنظیمات لازم را آماده می‌کنیم. تا آن زمان سایر بخش‌های برنامه قابل استفاده‌اند.",
+            Modifier.padding(horizontal = 20.dp),
+            style = MaterialTheme.typography.bodyMedium
+        )
+        Spacer(Modifier.weight(1f))
         )
     }
 }
