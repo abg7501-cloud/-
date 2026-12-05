@@ -118,6 +118,5 @@ private fun SatelliteMapScreen(onBack: () -> Unit) {
             style = MaterialTheme.typography.bodyMedium
         )
         Spacer(Modifier.weight(1f))
-        )
     }
 }
