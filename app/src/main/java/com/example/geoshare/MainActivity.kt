@@ -1,4 +1,3 @@
-
 package com.example.geoshare
 
 import android.os.Bundle
@@ -12,7 +11,6 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.navigation.compose.*
-import com.google.android.gms.maps.model.MapType
 import com.google.maps.android.compose.*
 
 class MainActivity : ComponentActivity() {
